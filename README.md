@@ -1,0 +1,2 @@
+# Jpredict-Scanner
+Predictor
